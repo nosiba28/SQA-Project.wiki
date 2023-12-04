@@ -1,9 +1,8 @@
 # Meeting Agenda-01
 
 
-#### Date/Location: 28-11-2023 at 22:50, Google Meet
-
-#### Meeting Duration: 1 Hour
+**Date/Location: 28-11-2023 at 22:50, Google Meet**
+**Meeting Duration: 1 Hour**
 
 ## Information Updates/Reminders
 
