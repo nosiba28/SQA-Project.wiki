@@ -1,5 +1,4 @@
 **Date/Location: 28-11-2023 at 22:50, Google Meet**
-**Meeting Duration: 1 Hour**
 
 ## Information Updates/Reminders
 
