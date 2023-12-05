@@ -26,17 +26,17 @@
 
 ## Actions
 
-1. Meeting organizing
-1. Create Trello board
-1. Create GitHub repo
-1. Create Discord Server
-1. Documentation tools
-1. Coding Standards
+- [x] Meeting organizing
+- [x] Create Trello board
+- [x] Create GitHub repo
+- [x] Create Discord Server
+- [x] Documentation tools
+- [x] Coding Standards
 
 |    Actions    | Allocated team member(s) |    Deadline    |
 | ------------- | -------------------------| -------------- |
-| Action-5      | LA                       |   06/12/2023   |
-| Action-3,4,5  | NA                       |   06/12/2023   |
-| Action-2,6    | AS                       |   06/12/2023   |
-| Action-6      | MA                       |   06/12/2023   |
-| Action-1,6    | HK                       |   06/12/2023   |
+| Action-5      | LA                       |   07/12/2023   |
+| Action-3,4,5  | NA                       |   07/12/2023   |
+| Action-2,6    | AS                       |   07/12/2023   |
+| Action-6      | MA                       |   07/12/2023   |
+| Action-1,6    | HK                       |   07/12/2023   |
