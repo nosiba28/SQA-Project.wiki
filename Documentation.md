@@ -1,2 +1,1 @@
-[[Documentation tools for python.pdf](https://github.com/nosiba28/SQA-Project/files/13565160/Documentation.tools.for.python.pdf)
-](https://drive.google.com/file/d/1ces2-YMIaHDZ5RQ3fo5wnXhMeQ6vaP0A/view?usp=sharing)
+[Documentation Tools](https://drive.google.com/file/d/1ces2-YMIaHDZ5RQ3fo5wnXhMeQ6vaP0A/view?usp=sharing)
