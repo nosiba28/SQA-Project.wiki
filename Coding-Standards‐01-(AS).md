@@ -58,5 +58,8 @@ raise AttributeError(
 * Don't change an existing project conventions. Never pick worse name of variables to fitting code in 79 columns.
 
 
-#
+# Imports  
+
+PEP-8 suggests that import should be grouped into following order:
+
 
