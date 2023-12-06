@@ -112,13 +112,13 @@ This decision aligns with our project's goals, emphasizing community support, fl
 
 ![](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/21.png)
 
-<br>
+
 
 - Then copy the path of index.html file.
 - Then open this path using our browser.
 - Now, the documentation is:
 
-<br>
+
 
 ![](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/22.png)
 
