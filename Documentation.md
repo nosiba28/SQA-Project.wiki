@@ -48,3 +48,19 @@ This decision aligns with our project's goals, emphasizing community support, fl
 [link-to-sphinx-docs]: https://sphinx-doc.org/
 [link-to-mkdocs]: https://www.mkdocs.org/
 [link-to-djangorest-docs]: https://www.django-rest-framework.org/``
+
+![](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/11.png)
+![](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/12.png)
+![](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/12.png)
+![](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/12.png)
+![](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/12.png)
+![](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/12.png)
+![](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/12.png)
+![](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/12.png)
+![](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/12.png)
+![](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/12.png)
+![](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/12.png)
+![](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/12.png)
+![](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/12.png)
+![](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/12.png)
+![](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/12.png)
