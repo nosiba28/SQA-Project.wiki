@@ -46,9 +46,39 @@ In the domain of e-commerce, risks encompass potential challenges that can disru
 -------
 
 # 2. Overall Description
+In this section we will discuss about what is and is not expected of our E-commerce system. In addition to the
+cases which are intentionally unsupported and assumptions that will be used in the creation of the E-commerce
+system.
 
+## 2.1 User Classes and Characteristics
+1. Sytem: It is the system administrator class who will maintain the overall web activities
+1. Login: Customer and Admin use this class to access the system
+1. Cutomer: User who will will purchase the things and save the attributes of product sale.
+1. Merchant: User who will upload their products on the web
+1. Recommendation- It recommends the users for choosing their best products.
+1. Exchanging: User who will upload their products on the web
+1. Offers: It offers promotion to the products
+1. Notification: It will notify users about offers and discounts
 
---------
+## 2.2 User Needs
+1. As many people including students don’t have enough time to go for shopping so they can easily find
+1. their desired products through this system
+1. Through this system user not only can purchase the products but also exchange their old products and
+1. sell them.
+1. User can request for any kind of products
+1. In case of product’s delivery, any customer’s desire is to get the product fast and this case this system
+1. will help to make the fastest delivery.
+1. User can also enhance their communication skills through this interactive system
+
+## 2.3 Operating Environment
+1. First it will operate on Internet explorer version 6 and Google Chrome. In next increment it will browse
+1. other browsers such as Mozilla, Firefox and for their different version also.
+1. Firesbase:To store data in database we will use Firebase
+1. Distributed database :For Distributing the data we will use Github
+1. Operating System : It can be open on any OS like android, ios, windows as well as Mac.
+1. Ram : The RAM should be at least 1GB. But for better performance we recommend 2GB
+1. Platform: .net/Java/JavaScript/PHP
+
 # 3. Requirements
 
 
