@@ -134,6 +134,113 @@ steps.
 1. Attempting to log in during system maintenance hours are unable to access their accounts.
 1. The "Forgot Password" link fails to send a password reset email.
 
+## Product Discovery
+
+Product Discovery is a crucial components of an e-commerce system that significantly enhance the user experience by helping customers to find products more efficiently.
+As a customer I need to be able to search,filter,sort and view product details so that I can navigate through
+the vast array of products available on an e-commerce system.
+
+### Search Functionality
+
+As a customer,I need to initiate search by entering keywords, product names, or phrases into the search bar
+so that I can find the desired products quickly.
+
+### Success
+
+* Login to the system
+* Enter a product name or keywords to find the specific product
+* Successfully display the product
+
+### Failure
+
+* The system rejects the operation if the user is not registered
+* Irrelevant or incomplete search results when attempt to ambiguous queries
+* Addressing issues as out-of-stock visibility
+
+
+### Filtering options
+
+As a customer,after the initial search, I need to use filters to refine results. It is based on criteria such as price
+range, brand, size, color, and customer ratings, tailoring the results to meet the preferences.
+
+### Success
+
+* Login to the system
+* Utilize filtering options to refine search results based on criteria such as price range, brand, size, color,
+* and customer ratings.
+* Filters should be dynamic and update in real-time as users make selections
+* Successfully display filters in a clear and user-friendly manner, possibly in a sidebar or dropdown menu
+
+### Failure
+
+* The system rejects the operation if the user is not logged in
+* Ineffective filtering options leading to an inability to refine search results as intended
+* Issues with the visibility or accuracy of out-of-stock products in the filtered results, impacting the ability
+* to make informed choices.
+
+### Sorting Features
+
+As a customer, I need the ability to sort search results to quickly locate products based on my preferences,
+allowing for a more efficient and personalized shopping experience.
+
+### Success
+
+* Login to the system
+* Perform a search using keywords, product names, or phrases.
+* Utilize sorting options to arrange search results based on criteria such as relevance, price (low to high or
+* high to low), customer ratings, and newest arrivals.
+* Successfully view search results sorted according to the chosen criteria.
+
+### Failure
+
+* The system rejects the operation if the user is not logged in
+* Sorting options are ineffective, leading to an inability to organize search results as intended.
+* Technical glitches resulting in incorrect sorting or disruption of the sorting functionality.
+* Out-of-date or inaccurate product information impacting the reliability of sorting results.
+
+### Viewing Product Details
+
+As a customer, I need to access comprehensive information about a product by viewing its details, enabling
+me to make informed purchase decisions.
+
+### Success
+
+* Login to the system
+* Navigate to a product of interest, either through search, filtering, or sorting
+* Click on the product to access detailed information, including product description, specifications, pricing,
+* availability, customer reviews, and high-quality images.
+* Successfully view and understand all relevant details about the selected product.
+
+### Failure
+
+* The system rejects the operation if the user is not logged in
+* Technical issues preventing the proper loading or display of product details
+* Incomplete or inaccurate product information impacting the customer’s ability to make informed decisions
+* Limited availability of high-quality images or customer reviews for the selected product.
+
+
+## Offers and Discounts
+
+As an admin, I need to manage and optimize the "Offers and Discounts" feature to attract and retain customers,stimulate sales, and enhance the overall shopping experience.
+
+### Success
+
+* Log in to the system with administrative credentials
+* Create and configure various promotions, including percentage discounts, fixed amount discounts, BOGO
+* offers, bundle deals, and loyalty program benefits
+* Generate and distribute unique and secure coupon codes for specific promotions
+* Set expiration dates for promotions to control their duration.
+* Monitor and analyze the performance of different promotions using analytics tools
+* Plan and execute targeted email campaigns to communicate ongoing and upcoming offers to customers
+
+### Failure
+
+* The system denies access if the administrator credentials are incorrect
+* Technical glitches affecting the creation, configuration, or monitoring of promotions
+* Ambiguous or incomplete terms and conditions leading to confusion among customers
+* Limited visibility or accuracy of out-of-stock products in the promotion results
+* Challenges in maintaining accurate pricing or discount information
+
 
 ## Cart Management
 
