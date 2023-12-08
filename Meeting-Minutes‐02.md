@@ -37,11 +37,14 @@
 1. Wishlist
 1. Ratings (feedback, ratings, review, support/contact us)
 1. Return and refund policy 
+1. SRS introduction
+1. SRS overall description
+1. SRS non-functional requirements
 
-|    Actions    | Allocated team member(s) |    Deadline    |
-| ------------- | -------------------------| -------------- |
-| Action-2,8    | LA                       |   08/12/2023   |
-| Action-3,11   | NA                       |   08/12/2023   |
-| Action-4,7    | AS                       |   08/12/2023   |
-| Action-5,10    | MA                       |   08/12/2023   |
-| Action-1,6,9    | HK                       |   08/12/2023   |
+|      Actions      | Allocated team member(s) |    Deadline    |
+| ----------------- | -------------------------| -------------- |
+| Action-2,8,13     | LA                       |   08/12/2023   |
+| Action-3,11,12    | NA                       |   08/12/2023   |
+| Action-4,7,14     | AS                       |   08/12/2023   |
+| Action-5,10,13    | MA                       |   08/12/2023   |
+| Action-1,6,9,12   | HK                       |   08/12/2023   |
