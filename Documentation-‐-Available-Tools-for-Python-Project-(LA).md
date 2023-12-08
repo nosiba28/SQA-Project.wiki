@@ -14,7 +14,7 @@ projects are-
 * Supports extension for customizing documentation output
 * May find the syntax less straightforward compared to Markdown.
 
-** MkDocs**
+**MkDocs**
 * Simple and easy set up
 * Widely used for small projects
 * But may be less powerful than Sphinx for large or complex project
