@@ -15,7 +15,7 @@
 **End Time: 21:30**
 
 ## Chair and Minute Taker
-`HK` `NA`
+`HK` `AS`
 
 ## Decisions
 
