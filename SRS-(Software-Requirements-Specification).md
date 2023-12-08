@@ -1,4 +1,4 @@
-# Introduction
+# 1. Introduction
 The Software Requirements Specification serves as a comprehensive document outlining the mutual agreement between the client and the developer for the requested software product. Its main purpose is to provide a clear and descriptive statement of user requirements, serving as a guiding reference for ongoing development.
 
 ## 1.1 Purpose
@@ -43,8 +43,63 @@ In the domain of e-commerce, risks encompass potential challenges that can disru
 5. **Credit Card Scams**
    Dealing with stolen credit card information is a common concern. Robust security measures are needed to counteract such scams.
 
+# 2. Overall Description
 
-# Functional Requirements
+# 3. Requirements
+
+
+## 3.1 Functional Requirements
+
+
+## User Registration
+
+As an Unregistered user, I want to be able to register to the website so that I can sign up my register account.
+
+### Success
+
+1. A registration form is given when clicked on ’signup’.
+1. Provide valid information including a unique username, email address, a strong password, and other
+required details.
+1. Users are required to agree to the terms and conditions before completing the registration process.
+1. After successful registration, user receives an email with a verification link to confirm their email address.
+1. After registration, users are prompted to complete profile by adding additional information such as a
+profile picture or preferences
+
+### Failure
+
+1.Email Already Registered - display an error message.
+1. Weak Password Rejection - system rejects the password, prompting the user to create a stronger password.
+1. 'Entered Password' and 'Re-enter Password' do not match - show error alert ’Password entries do not
+match’.
+1. User does not receive or encounters issues with the email verification link - display error message "Link
+expired or invalid".
+1. Heavy traffic or undergoes maintenance - alert message "Service temporarily unavailable".
+
+
+## User Login
+
+As a registered user, I want to login to be able to sign in to a website so that I can access my personal profile
+or dashboard.
+
+### Success
+
+1. Enter a username and password. The username is most often the user’s email address.
+1. “Remember me” ticked – store cookie/automatic login next time. If not ticked force to login next time.
+1. Verify identity via CAPTCHA or other security measures to prevent unauthorized access.
+1. Click submit, the username/email is searched. If found, an encrypted version of the password is then
+compared with the stored encrypted version.
+1. The profile is updated with the latest login date time.
+1. Finally the user is shown a screen that they are entitled to see based on the outcome of the previous
+steps.
+
+### Failure
+
+1, User id is incorrect – display an error message
+1. Password does not match or has expired – display an error message
+1. Account has been disabled – display an error message.
+1. Attempting to log in during system maintenance hours are unable to access their accounts.
+1. The "Forgot Password" link fails to send a password reset email.
+
 
 ## Cart Management
 
@@ -118,4 +173,124 @@ By implementing these features, the Return and Refund functionality aims to prov
 - The system fails to clearly communicate the refund amount or provides inaccurate information, leading to confusion and dissatisfaction.
 
 - Delays in processing refunds beyond the estimated timeline may result in customer frustration and a loss of trust in the return and refund process.
+
+
+
+## Product Management
+
+Product management Enables admins to add, edit, or remove products with details like name, description,
+price, and images.
+As an admin, I want to efficiently manage the inventory and products on the e-commerce platform so that I
+can ensure accurate stock levels and proper presentation to customers.
+
+### Addition and Editing of Products
+
+As an admin, I should be able to add new products to the inventory so that the products are sufficient.
+I should be able to edit existing product details so that product information are up-to-date.
+
+### Success
+
+* Successfully add a new shirt to the system, and it is visible on the website for customers to browse and
+purchase.
+* Successfully update the price of a dress, and the changes reflect on the product page.
+
+### Failure
+
+* The system rejects the addition if mandatory details like price or product image are missing, providing
+an error message.
+* Attempt to edit a non-existent product, the system displays an error message.
+
+### Inventory Management
+
+As an admin, I need to view current stock levels for each product.
+As an admin, I should receive notifications so that I can view low stock levels or out-of-stock products.
+
+### Success
+
+* The admin accurately monitors and views the stock levels for various products.
+* Low stock notifications are received promptly, allowing timely restocking.
+
+### Failure
+
+* The system fails to update in real-time, leading to incorrect stock levels displayed on the website.
+* Customers may order products that are actually out of stock.
+* If the notification system fails, admin may not be aware of low stock, leading to potential stockouts.
+
+### Product Categorization and Organization
+
+As an admin, I need to be able to categorize products into different categories or collections so that customers
+can easily browse.
+
+### Success
+
+* Successfully add new products to relevant categories.
+* Rearrange the order of products displayed within a category.
+* I assign products to multiple categories for broader visibility.
+
+### Failure
+
+* Products do not display correctly on the storefront.
+* Error occurs when attempting to create new categories.
+* Products are mistakenly tagged or misplaced in irrelevant categories.
+
+## Analytics and Reporting
+
+As an admin, I need to access analytics and reporting features so that I gain insights into the e-commerce
+platform’s performance, enabling data-driven decision-making.
+It includes insights into user behavior, sales patterns, popular products, and other key metrics.
+
+### Success
+
+* Successfully view a detailed report on the platform’s sales performance over the last month.
+* Successfully access analytics on user engagement, including page views, click-through rates, and time
+spent on the platform.
+* Generate a report highlighting the most popular products and categories.
+* Review analytics on conversion rates for different products and product categories.
+
+### Failure
+
+* Analytics tool fails to integrate with the database, resulting in incomplete or outdated data.
+* The reporting tools become temporarily inaccessible due to server issues or software glitches.
+* Admins misinterpret the data presented in the reports, leading to incorrect conclusions.
+* Reporting tools have a delay in updating, causing admins to rely on outdated information.
+
+## 3.2 Non-functional Requirements
+
+Non-functional requirements, rather than to specific behaviors or capabilities, provide the qualities and traits
+that specify how an e-commerce system runs. These requirements address the system’s performance, usability,
+security, scalability, and other qualities. Here are some non-functional requirements for our e-commerce system:
+
+### 3.2.1 Performance Requirements
+* The system should respond within a defined time frame. user log in under 10 seconds.
+* The system should handle 40% increased user traffic and at least 200 users without significant degradation
+in performance.
+* Handle a certain number of transactions or requests per unit of time, processing 1000 orders per hour.
+* Search result for product within 10 seconds.
+
+### 3.2.2 Safety Requirements
+* Robust user authentication measures to prevent unauthorized access to user accounts.
+* User data, especially payment details, will be encrypted using industry-standard protocols.
+*All financial transactions will be encrypted and comply with industry standards.
+
+### 3.2.3 Security Requirements
+* User roles and permissions are set to control access to sensitive information or functionalities.
+* System will lock an account after 5 unsuccessful login attempts.
+* Install firewalls and intrusion detection systems.
+
+### 3.2.4 Software Quality Attributes
+* System is user-friendly and easy to operate.
+* System responds promptly and efficiently to user interactions.
+* Minimal latency during peak usage.
+* Maintain functionality even in the event of hardware failure or unexpected issues.
+* System is designed to scale both vertically and horizontally.
+
+### 3.2.5 Business Rules
+* Only administrators have the authority to add or remove products from the inventory.
+* Customers can edit or cancel orders within 48 hours of purchase, except for items already shipped.
+* Only managers are authorized to create offers, promotions and discounts.
+* Marketing customer service representatives can initiate return authorizations based on specific criteria
+outlined in the return policy.
+* Management teams can propose new products.
+
+
 
