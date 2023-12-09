@@ -91,23 +91,23 @@ As an Unregistered user, I want to be able to register to the website so that I 
 
 ### Success
 
-1. A registration form is given when clicked on ’signup’.
-1. Provide valid information including a unique username, email address, a strong password, and other
+- A registration form is given when clicked on ’signup’.
+- Provide valid information including a unique username, email address, a strong password, and other
 required details.
-1. Users are required to agree to the terms and conditions before completing the registration process.
-1. After successful registration, user receives an email with a verification link to confirm their email address.
-1. After registration, users are prompted to complete profile by adding additional information such as a
+- Users are required to agree to the terms and conditions before completing the registration process.
+- After successful registration, user receives an email with a verification link to confirm their email address.
+- After registration, users are prompted to complete profile by adding additional information such as a
 profile picture or preferences
 
 ### Failure
 
-1.Email Already Registered - display an error message.
-1. Weak Password Rejection - system rejects the password, prompting the user to create a stronger password.
-1. 'Entered Password' and 'Re-enter Password' do not match - show error alert ’Password entries do not
+- Email Already Registered - display an error message.
+- Weak Password Rejection - system rejects the password, prompting the user to create a stronger password.
+- 'Entered Password' and 'Re-enter Password' do not match - show error alert ’Password entries do not
 match’.
-1. User does not receive or encounters issues with the email verification link - display error message "Link
+- User does not receive or encounters issues with the email verification link - display error message "Link
 expired or invalid".
-1. Heavy traffic or undergoes maintenance - alert message "Service temporarily unavailable".
+- Heavy traffic or undergoes maintenance - alert message "Service temporarily unavailable".
 
 
 ## User Login
@@ -117,22 +117,22 @@ or dashboard.
 
 ### Success
 
-1. Enter a username and password. The username is most often the user’s email address.
-1. “Remember me” ticked – store cookie/automatic login next time. If not ticked force to login next time.
-1. Verify identity via CAPTCHA or other security measures to prevent unauthorized access.
-1. Click submit, the username/email is searched. If found, an encrypted version of the password is then
+- Enter a username and password. The username is most often the user’s email address.
+- “Remember me” ticked – store cookie/automatic login next time. If not ticked force to login next time.
+- Verify identity via CAPTCHA or other security measures to prevent unauthorized access.
+- Click submit, the username/email is searched. If found, an encrypted version of the password is then
 compared with the stored encrypted version.
-1. The profile is updated with the latest login date time.
-1. Finally the user is shown a screen that they are entitled to see based on the outcome of the previous
+- The profile is updated with the latest login date time.
+- Finally the user is shown a screen that they are entitled to see based on the outcome of the previous
 steps.
 
 ### Failure
 
-1, User id is incorrect – display an error message
-1. Password does not match or has expired – display an error message
-1. Account has been disabled – display an error message.
-1. Attempting to log in during system maintenance hours are unable to access their accounts.
-1. The "Forgot Password" link fails to send a password reset email.
+- User id is incorrect – display an error message
+- Password does not match or has expired – display an error message
+- Account has been disabled – display an error message.
+- Attempting to log in during system maintenance hours are unable to access their accounts.
+- The "Forgot Password" link fails to send a password reset email.
 
 ## Product Discovery
 
@@ -246,62 +246,60 @@ As an admin, I need to manage and optimize the "Offers and Discounts" feature to
 
 In our E-commerce system, Cart Management is paramount to providing a user-friendly shopping experience.
 
-**Actor:** Customer
+
 
 ### Success:
 
-1. Customer can easily and effortlessly purchase a product by adding their desired items to the cart from the product pages through an intuitive "Add to Cart" button. Customers search the product by their category, choose them, and add to the cart.
+- Customer can easily and effortlessly purchase a product by adding their desired items to the cart from the product pages through an intuitive "Add to Cart" button. Customers search the product by their category, choose them, and add to the cart.
 
-2. Another option to show the added cart products. The "View Cart" option allows customers to review selected items, providing a detailed overview including productID, ProductName, productQuantities, and prices. This feature empowers customers with transparency and facilitates informed decision-making before proceeding to checkout.
+- Another option to show the added cart products. The "View Cart" option allows customers to review selected items, providing a detailed overview including productID, ProductName, productQuantities, and prices. This feature empowers customers with transparency and facilitates informed decision-making before proceeding to checkout.
 
-3. To enhance flexibility, allowing customers to effortlessly modify their carts by adjusting quantities or promptly removing items.
+- To enhance flexibility, allowing customers to effortlessly modify their carts by adjusting quantities or promptly removing items.
 
-4. The "Clear Cart" option allows providing customers with the ability to swiftly empty their entire cart when needed.
+- The "Clear Cart" option allows providing customers with the ability to swiftly empty their entire cart when needed.
 
-5. The system ensures cart persistence, preserving selections even if customers log out or close their browsers. This persistence enables a continuous and convenient shopping journey.
+- The system ensures cart persistence, preserving selections even if customers log out or close their browsers. This persistence enables a continuous and convenient shopping journey.
 
 Overall, our Cart Management system is designed to empower customers with control, convenience, and a streamlined shopping process.
 
 ### Failure:
 
-1. If any product added to the cart becomes unavailable, it does not proceed to the further checkout process.
+- If any product added to the cart becomes unavailable, it does not proceed to the further checkout process.
 
-2. During the checkout process, if the payment gateway encounters an error, users may face difficulties completing the transaction, leading to potential order cancellations.
+- During the checkout process, if the payment gateway encounters an error, users may face difficulties completing the transaction, leading to potential order cancellations.
 
-3. Poorly designed cart modification options may lead to accidental removal of items or unintentional changes in quantities, causing inconvenience for users.
+- Poorly designed cart modification options may lead to accidental removal of items or unintentional changes in quantities, causing inconvenience for users.
 
-4. If the cart review page does not display accurate product details or fails to load, users may face confusion and hesitation during the checkout process.
+- If the cart review page does not display accurate product details or fails to load, users may face confusion and hesitation during the checkout process.
 
-5. Users encounter problems adding items to the cart, leading to frustration and potential abandonment of the purchase.
+- Users encounter problems adding items to the cart, leading to frustration and potential abandonment of the purchase.
 
-6. No internet connection.
+- No internet connection.
 
-7. Page not found or 404 errors occur.
+- Page not found or 404 errors occur.
 
 ## Return and Refund Policy
 
 In our E-commerce system, a customer can initiate a return and request a refund for a product that they are not satisfied with or that is defective. A customer should be able to easily find information about the return and refund policy on the platform.
 
-**Actors:** Customer, Admin.
-**Medium:** Email, SMS.
 
 ### Success:
 
-1. From the customer’s order history or account settings, there should be an option to initiate a return for a specific product.
+- From the customer’s order history or account settings, there should be an option to initiate a return for a specific product.
 
-2. During the return process, the customer wants to be able to provide reasons for returning the item, such as defects, dissatisfaction, or receiving the wrong product.
+- During the return process, the customer wants to be able to provide reasons for returning the item, such as defects, dissatisfaction, or receiving the wrong product.
 
-3. The customer should be able to select the specific items from their order that they want to return.
+- The customer should be able to select the specific items from their order that they want to return.
 
-4. After initiating a return, the customer wants to be able to track the status of their return request.
+- After initiating a return, the customer wants to be able to track the status of their return request.
 
-5. Receive timely notifications regarding the approval or decline of the customer’s return request.
+- Receive timely notifications regarding the approval or decline of the customer’s return request.
 
-6. Upon approval, the system should clearly communicate the refund amount and provide information on how the refund will be processed.
+- Upon approval, the system should clearly communicate the refund amount and provide information on how the refund will be processed.
 
-7. The system should provide an estimated timeline for when the refund will be processed and the funds returned to the original payment method.
+- The system should provide an estimated timeline for when the refund will be processed and the funds returned to the original payment method.
 
-8. The customer should have access to a history of their past return requests for reference.
+- The customer should have access to a history of their past return requests for reference.
 
 By implementing these features, the Return and Refund functionality aims to provide a transparent and user-friendly process for customers seeking to return items and obtain refunds in a simple manner.
 
@@ -314,6 +312,56 @@ By implementing these features, the Return and Refund functionality aims to prov
 - The system fails to clearly communicate the refund amount or provides inaccurate information, leading to confusion and dissatisfaction.
 
 - Delays in processing refunds beyond the estimated timeline may result in customer frustration and a loss of trust in the return and refund process.
+
+## Notification Management
+
+Notification management is an integral part of any Ecommerce site, ensuring continuous connection with customers and keeping them informed about day-to-day business, offers, policies, order confirmation, and cancellations.
+
+### Users' Perspective
+
+As a customer, I want to be notified about my order confirmation, cancellation, refunding, and all updates such as offers, discounts, and campaigns on the site.
+
+### Success
+
+- Upon a customer's first registration, they will successfully receive a verification email with a secret code for authenticity confirmation.
+- Order confirmations trigger notifications via email/sms to the customer.
+- Cancellation requests result in notifications via email/sms according to the site's policy.
+- Refund requests, following the return policy, trigger corresponding notifications to the customer.
+- Customers can successfully receive updates by enabling the 'notification on' feature and can disable it to turn off notifications.
+
+### Failure
+
+- Notification delivery may experience delays or failures caused by unexpected network issues, slow response from the system, or system failures.
+
+### Admin's Perspective
+
+As an admin, I want to manage the notification functionality.
+
+### Success
+
+- Admins can selectively notify a limited group of customers for special events, e.g., special discounts for those with transactions over 10,000 Tk in a month.
+- Admins have the authority to block suspected client accounts from receiving site updates.
+- Admins can set notification limits for any customer.
+
+### Failure
+
+- There may be a delay in updating notification settings due to any network or system issues.
+- Notification delivery process may encounter challenges, and failures due to any issues related to the network or the system.
+
+## Wishlist Feature
+
+As a customer, I want to create and manage a wishlist on the Ecommerce site for tracking products I am interested in for future purchase.
+
+### Success
+
+- A customer can successfully add his/her interested products to the wishlist by selecting the "Add to Wishlist" option.
+- Customers can successfully remove products they no longer have interest in from the wishlist by choosing the "Remove from Wishlist" option.
+- Customers can successfully move a product from the wishlist to the cart for purchase by selecting the "Proceed to Cart" option.
+
+### Failure
+
+- Unable to proceed from wishlist to cart due to stock unavailability: "Stock out."
+- Issues with adding/removing products to/from wishlist due to network 
 
 
 
