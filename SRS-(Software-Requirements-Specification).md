@@ -498,21 +498,20 @@ As a registered user, I want to seamlessly place orders for products I wish to p
 
 ## Payment Gateway Integration
 ### Actor: Admin
-
+As an admin, I want to oversee the integration and functionality of the payment gateway for secure and efficient transaction processing.
 ### Success
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Verify successful integration of the chosen payment gateway into the e-commerce platform.
+* Ensure encrypted and secure transmission of customer payment information during transactions.
+* Monitor successful payment confirmations and verify payment details for each order.
+* Receive notifications for failed payment transactions and take appropriate actions.
+* Access a comprehensive log of all transactions, including successful and unsuccessful payments.
 
 
 ### Failure
-* 
-
+* Receive immediate alerts for any payment gateway issues, such as downtime or connection failures.
+* Address and resolve payment discrepancies, ensuring accurate financial records.
+* Collaborate with technical support to resolve any integration issues impacting the payment process.
+* Regularly review and update payment gateway settings, including security protocols and supported payment methods.
 
 ## 3.2 Non-functional Requirements
 
