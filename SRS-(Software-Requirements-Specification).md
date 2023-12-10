@@ -513,6 +513,21 @@ As an admin, I want to oversee the integration and functionality of the payment 
 * Collaborate with technical support to resolve any integration issues impacting the payment process.
 * Regularly review and update payment gateway settings, including security protocols and supported payment methods.
 
+
+## Ratings
+### Actor: Customer
+As a customer, I want to share my feedback, provide ratings, and write reviews for products I have purchased.
+### Success
+* Log in to the system with my credentials.
+* Navigate to the product I want to review.
+* Submit a rating (star rating) and provide written feedback about my experience with the product.
+* View my submitted reviews in my account's order history.
+
+### Failure
+* Encounter technical issues preventing the submission of feedback or ratings, displaying an error message.
+* Receive a confirmation message upon successful submission of feedback, ensuring that my input is recorded.
+* In case of a negative experience, access a "Contact Us" feature to provide additional comments or seek support from customer service.
+
 ## 3.2 Non-functional Requirements
 
 Non-functional requirements, rather than to specific behaviors or capabilities, provide the qualities and traits
