@@ -464,15 +464,19 @@ spent on the platform.
 ## Order Processing and Management
 
 ### Actor: Admin
+As an admin, I need to efficiently manage and process incoming orders to ensure a smooth workflow and timely fulfillment.
 ### Success
-*
-*
-*
-*
-
+* Access the admin dashboard with the necessary credentials.
+* Receive real-time notifications for new orders, displaying essential details such as order ID, products, and customer information.
+* View a comprehensive order list with order status (pending,processing,shipped,delivered).
+* Update order status based on the progress of order fulfillment (mark as processed, shipped, or delivered).
+* Access detailed order information, including product quantities, prices, and customer shipping details.
+* Easily identify and manage orders with special requests or specific instructions.
 
 ### Failure
-
+* Experience delays in order status updates due to technical glitches, with a system message alerting to the delay.
+* Encounter system errors preventing the display of new orders, triggering an error message for investigation.
+* Receive immediate alerts for high-priority orders or those requiring urgent attention, such as expedited shipping requests.
 
 
 
