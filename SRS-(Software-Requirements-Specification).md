@@ -79,6 +79,24 @@ system.
 1. Ram : The RAM should be at least 1GB. But for better performance we recommend 2GB
 1. Platform: .net/Java/JavaScript/PHP
 
+
+## 2.4 Constraints
+Constraints in the system outline any limitations or restrictions that may impact the development or functionality of the E-commerce management system.
+1. Technology Compatibility : The system may face compatibility issues with outdated browsers.
+1. Internet Connectivity : Users must have a stable internet connection to access and use the E-commerce system.
+1. Data Security : Security measures will be implemented to protect user data.
+1. Hardware Requirements : The system's performance is dependent on the user's device capabilities. 
+1. User Authentication : he security of user accounts relies on the strength of their passwords and the security of their login credentials. 
+
+## 2.5 Assumptions
+Assumptions highlight the expectations or suppositions made during the planning and development of the E-commerce system.
+1. User Familiarity : It is assumed that users have a basic understanding of online shopping practices and are familiar with common e-commerce platform interactions.
+1. Internet Availability : The assumption is made that users will have consistent access to the internet for the system to function optimally.
+1. Data Accuracy : The system assumes that information provided by users, merchants, and administrators is accurate. 
+1. Firebase Reliability : The system assumes the reliability of the Firebase platform for data storage.
+1. Legal Compliance : It is assumed that users and merchants will adhere to legal and ethical standards in their interactions and transactions within the E-commerce system.
+
+
 # 3. Requirements
 
 
