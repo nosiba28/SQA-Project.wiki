@@ -479,6 +479,18 @@ As an admin, I need to efficiently manage and process incoming orders to ensure 
 * Receive immediate alerts for high-priority orders or those requiring urgent attention, such as expedited shipping requests.
 
 
+### Actor: Customer
+### Success
+* 
+* 
+* 
+* 
+
+### Failure
+* 
+* 
+
+
 
 
 ## 3.2 Non-functional Requirements
