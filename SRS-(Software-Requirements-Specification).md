@@ -480,17 +480,38 @@ As an admin, I need to efficiently manage and process incoming orders to ensure 
 
 
 ### Actor: Customer
+As a registered user, I want to seamlessly place orders for products I wish to purchase, ensuring a straightforward and secure payment process.
+### Success
+* Login to the system with my credentials.
+* Browse the products and add desired items to my cart.
+* Proceed to checkout, providing accurate shipping details.
+* Select a preferred payment method (credit card,PayPal,Bkash etc.).
+* Complete the order by confirming payment through a secure payment gateway.
+* Receive an order confirmation email with detailed information about the purchased items and delivery estimates.
+* View the order history in "My Account" to track the status of my recent purchases.
+
+### Failure
+* If any product in my order becomes unavailable during checkout, prevent the order completion and display a "Product Out of Stock" message.
+* Encounter difficulties during the payment process, leading to an error message and guidance on resolving the issue.
+* Experience delays in order confirmation emails or fail to receive them, resulting in uncertainty about the successful order placement.
+
+
+## Payment Gateway Integration
+### Actor: Admin
+
 ### Success
 * 
 * 
 * 
 * 
+* 
+* 
+* 
+* 
+
 
 ### Failure
 * 
-* 
-
-
 
 
 ## 3.2 Non-functional Requirements
