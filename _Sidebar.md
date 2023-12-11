@@ -1,1 +1,1 @@
-![cart icon](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/shopping-cart.png)<img src="https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/shopping-cart.png" width="30" height="30">
+![cart icon]<img src="https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/shopping-cart.png" width="70" height="70">
