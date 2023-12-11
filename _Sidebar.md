@@ -1,0 +1,1 @@
+![cart icon](https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/shopping-cart.png)
