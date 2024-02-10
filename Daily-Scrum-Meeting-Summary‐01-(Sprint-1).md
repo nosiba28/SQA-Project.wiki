@@ -6,8 +6,8 @@
 
 Daily task Progress:
 1. **LA-** Discussed about product discovery feature 
-1.** NA-** Discussed about cart management feature 
+1. **NA-** Discussed about cart management feature 
 1. **AS-** Discussed about product management feature 
-1.** HK-** Discussed about notification and Wishlist feature 
+1. **HK-** Discussed about notification and Wishlist feature 
 1. **MA-** Discussed about order management feature 
 
