@@ -2,7 +2,7 @@
 
 **Date/Location: 13-02-2024 at 22:00, Google Meet**
 #### Frequency: Daily
-#### Meeting length: 15 minutes
+#### Meeting length: 20 minutes
 
 Daily task progress:
 
