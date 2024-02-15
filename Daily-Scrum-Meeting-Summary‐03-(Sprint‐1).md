@@ -1,4 +1,4 @@
-#Scrum Summary
+# Scrum Summary
 
 **Date/Location: 12-02-2024 at 22:00, Google Meet**
 #### Frequency: Daily
@@ -29,6 +29,6 @@ Daily task progress:
 - [x] base app created
 - [x] order model added
 
-55. **HK-**
+5. **HK-**
 - [x] base app created
 - [x] wishlist model added
