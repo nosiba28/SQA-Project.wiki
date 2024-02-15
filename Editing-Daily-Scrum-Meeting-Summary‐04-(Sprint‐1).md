@@ -1,6 +1,6 @@
 # Scrum Summary
 
-**Date/Location: 12-02-2024 at 22:00, Google Meet**
+**Date/Location: 13-02-2024 at 22:00, Google Meet**
 #### Frequency: Daily
 #### Meeting length: 15 minutes
 
