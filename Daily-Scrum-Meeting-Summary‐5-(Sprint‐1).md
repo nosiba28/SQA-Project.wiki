@@ -6,8 +6,9 @@
 
 Daily task progress:
 
-1. **LA**    
-- [x] Working on Unit testing module(Search)
+1. **LA**  
+  
+- [x] Unit testing module added(Search) 
 - [x] Fixed authentication failure issues in unit testing module(Search)
 - [x] Commnet line documentation done 
 
@@ -27,6 +28,7 @@ Daily task progress:
 - [x] Unit testing module added(Admin)
 - [x] Fixed some issues in unit testing module(Admin)
 - [x] Commnet line documentation done
+
 4. **MA-**
 
 - [x] Unit testing module added(Order Management)
