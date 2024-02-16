@@ -34,6 +34,10 @@ Daily task progress:
 4. **MA-**
 
 - [x] order model updated
+- [x] order model views updated
+- [x] order model apps updated
+- [x] order model updated for solved wishlist-cart conflict
+
 
 5. **HK-**
 
