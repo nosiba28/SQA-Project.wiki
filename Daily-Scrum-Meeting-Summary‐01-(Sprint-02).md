@@ -10,6 +10,6 @@ Daily Task Progress:
 | ------------- | -------------------------| -------------- |
 | LA            |                        |      |
 | NA            |                        |     |
-|AS             |                        |      |
+| AS            |           Implementing Return and Refund Policy feature             |   None   |
 | MA            |                        |      |
-| HK            |                        |      |
+| HK            |           Implementing Analytics and Reports feature             |  Faced error in test case    |
