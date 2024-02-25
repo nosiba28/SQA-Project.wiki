@@ -1,4 +1,4 @@
-Date/Location: `19.02.2024` `22:00` `Google Meet`
+Date/Location: `21.02.2024` `22:00` `Google Meet`
 
 **Frequency:** `Daily`
 
