@@ -8,8 +8,8 @@ Daily Task Progress:
 
 |    Allocated Member    | Progress |    Impediments    |
 | ------------- | -------------------------| -------------- |
-| LA            |            Completed Order History feature            |   None   |
-| NA            |           Completed Offers and Discount feature             |  None   |
+| LA            |            Completed Order History feature            |   Faced error in test case   |
+| NA            |           Completed Offers and Discount feature             |  Faced error in test case   |
 | AS            |           Completed Return and Refund Policy feature             |   Faced error in test case   |
-| MA            |           Completed Ratings and Feedback feature            |  None    |
+| MA            |           Completed Ratings and Feedback feature            |  Faced error in test case    |
 | HK            |           Completed Analytics and Reports feature             |  Faced error in test case    |
