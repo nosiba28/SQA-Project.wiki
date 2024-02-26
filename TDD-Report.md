@@ -89,3 +89,10 @@ For Return and Refund:
 For Analytics and Reporting: 
 
 ![428409447_194092280463579_7548828672384830358_n](https://github.com/nosiba28/SQA-Project/assets/54450304/458e470d-2799-41ef-a52f-dc3d1c94da78)
+
+For our project the overall coverage result:
+
+![image](https://github.com/nosiba28/SQA-Project/assets/54450304/a6ea338d-7691-4292-aa65-95f2729d5fe3)
+
+![image](https://github.com/nosiba28/SQA-Project/assets/54450304/8a1d72aa-5952-4160-b4b7-4fa4be5ab9d9)
+
