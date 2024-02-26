@@ -76,7 +76,8 @@ For Order History:
 ![423568444_2129617710709688_2195407122242441217_n](https://github.com/nosiba28/SQA-Project/assets/54450304/cda0bbb4-0601-4668-887a-cfab25b6bc44)
 
 
-![423568444_2129617710709688_2195407122242441217_n](https://github.com/nosiba28/SQA-Project/assets/54450304/ffff4239-d8b6-45dd-97e7-85be430dedeb)
+
+![423619680_1965646333831537_399625441503866229_n](https://github.com/nosiba28/SQA-Project/assets/54450304/bd6b8eb7-ecc7-4c9a-be33-4eb61c1dd0ca)
 
 
 For Return and Refund:
