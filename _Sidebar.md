@@ -8,4 +8,4 @@
 
 <img align="center" src="https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/shopping-cart.png" width='50' height='50'>     [CI Report](https://github.com/nosiba28/SQA-Project/blob/main/resources/Continuous_Integration_ReportCIR1.pdf)
 
-<img align="center" src="https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/shopping-cart.png" width='50' height='50'>     [TDD Report](https://github.com/nosiba28/SQA-Project/blob/main/resources/Continuous_Integration_ReportCIR1.pdf)
+<img align="center" src="https://github.com/nosiba28/SQA-Project/blob/main/wiki_images/shopping-cart.png" width='50' height='50'>     [TDD Report](https://github.com/nosiba28/SQA-Project/blob/main/resources/Test%20Driven%20Development.pdf)
