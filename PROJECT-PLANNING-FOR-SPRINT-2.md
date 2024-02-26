@@ -28,22 +28,22 @@ All of the team members please follow our Coding standard.
 For TDD all of the team members will use Pytest.
 
 
-# Team:
+## Team:
 
-## Team members' names
+### Team members' names
 * Liza Akter(LA)
 * Khandoker Nosiba Arifin(NA) 
 * Asmaul Shahana Begum(AS)
 * Mobassher Adnan Jihad(MA)
 * Humaun Kabir Nayem(HK) 
  
-## Team member's roles
+### Team member's roles
 
 
-# Estimates:
+## Estimates:
 
-## Effort hours
+### Effort hours
 Each team member will spend 2 hours per day on this week's project. (2 hours/day x 1 week) = 14 hours for each team member. We have 5 team members, so a total of 42 hours will be expected to spend on the project.
 
-## Lines of code
+### Lines of code
 Based on the features of the program and coding language (in Django) we are using, a minimum of 80-100 lines of code would be expected to have in our final product.
