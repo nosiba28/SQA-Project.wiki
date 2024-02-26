@@ -66,3 +66,25 @@ test_views.py:
 
 ### Test Coverage Statistics
 
+For Offers and Discount: 
+![428425252_768531942004197_9139211784529372899_n](https://github.com/nosiba28/SQA-Project/assets/54450304/6cc5ce35-e6f2-48b9-b30c-29ac608b3b28)
+
+![428395516_915895300271733_7556625378895498694_n](https://github.com/nosiba28/SQA-Project/assets/54450304/4d74f1c9-0246-498f-9843-4d8c9c78c9e5)
+
+For Order History:
+
+![423568444_2129617710709688_2195407122242441217_n](https://github.com/nosiba28/SQA-Project/assets/54450304/cda0bbb4-0601-4668-887a-cfab25b6bc44)
+
+
+![423568444_2129617710709688_2195407122242441217_n](https://github.com/nosiba28/SQA-Project/assets/54450304/ffff4239-d8b6-45dd-97e7-85be430dedeb)
+
+
+For Return and Refund:
+
+![image](https://github.com/nosiba28/SQA-Project/assets/54450304/96904364-5ef3-4670-aa15-88f378a4093e)
+
+![image](https://github.com/nosiba28/SQA-Project/assets/54450304/b042942a-9946-48ef-a6b9-86cf595f5481)
+
+For Analytics and Reporting: 
+
+![428409447_194092280463579_7548828672384830358_n](https://github.com/nosiba28/SQA-Project/assets/54450304/458e470d-2799-41ef-a52f-dc3d1c94da78)
