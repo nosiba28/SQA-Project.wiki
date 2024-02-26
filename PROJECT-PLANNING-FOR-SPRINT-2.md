@@ -46,9 +46,6 @@ For TDD all of the team members will use Pytest.
 
 
 ## Estimates:
+* Each team member will spend 2 hours per day on this week's project. (2 hours/day x 1 week) = 14 hours for each team member. We have 5 team members, so a total of 42 hours will be expected to spend on the project.
 
-### Effort hours
-Each team member will spend 2 hours per day on this week's project. (2 hours/day x 1 week) = 14 hours for each team member. We have 5 team members, so a total of 42 hours will be expected to spend on the project.
-
-### Lines of code
-Based on the features of the program and coding language (in Django) we are using, a minimum of 80-100 lines of code would be expected to have in our final product.
+* Based on the features of the program and coding language (in Django) we are using, a minimum of 80-100 lines of code would be expected to have in our final product.
