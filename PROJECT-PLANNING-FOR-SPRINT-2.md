@@ -38,6 +38,11 @@ For TDD all of the team members will use Pytest.
 * Humaun Kabir Nayem(HK) 
  
 ### Team member's roles
+| Team member(s)    | Roles |  
+| ------------- | -------------------------| 
+| HK      |  Project Manager                    |   
+| LA,NA,AS,MA,HK  | Documentation Lead                      |   
+| LA,NA,AS,MA,HK    | Development Lead                       |  
 
 
 ## Estimates:
